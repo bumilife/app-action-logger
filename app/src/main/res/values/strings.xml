@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">행위 로거</string>
+    <string name="accessibility_service_label">행위 로거 (화면·클릭 기록)</string>
+    <string name="accessibility_service_description">켜져 있는 동안 실행되는 모든 앱의 화면 전환과 버튼 클릭 기록을 수집해 설정한 Cloudflare Worker로 전송합니다. 비밀번호 입력칸의 내용은 항상 [PASSWORD]로 가려지며 수집되지 않습니다. 제외할 앱은 앱 화면에서 체크해 뺄 수 있습니다.</string>
+</resources>

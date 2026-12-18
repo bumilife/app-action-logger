@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  화면 전환(TYPE_WINDOW_STATE_CHANGED)과 클릭(TYPE_VIEW_CLICKED)만 받는다.
+  패키지 필터는 XML이 아니라 ActionLoggerService 에서 제외 목록(블랙리스트)으로 처리한다.
+  flagReportViewIds: 클릭된 뷰의 viewIdResourceName 수집.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeViewClicked"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagReportViewIds|flagIncludeNotImportantViews"
+    android:canRetrieveWindowContent="true"
+    android:description="@string/accessibility_service_description"
+    android:notificationTimeout="50"
+    android:settingsActivity="com.bumilife.actionlogger.MainActivity" />
