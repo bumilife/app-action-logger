@@ -26,10 +26,13 @@ object QueueStore {
                 val f = file(context)
                 f.parentFile?.mkdirs()
                 f.appendText(jsonLine + "\n", Charsets.UTF_8)
-                if (f.length() > MAX_FILE_BYTES) trimLocked(f)
+                if (f.length() > MAX_FILE_BYTES) {
+                    trimLocked(f)
+                }
             } catch (t: Throwable) {
                 Log.w(TAG, "queue append failed", t)
             }
+            Unit
         }
     }
 
